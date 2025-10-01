@@ -17,6 +17,8 @@ Follow these steps to get the presentation up and running on your computer
 
 ### Remote
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/040e9071-c0b6-4d76-a938-eee0cb450936/deploy-status)](https://app.netlify.com/projects/fully-server-side-rendered-web-apps/deploys)
+
 Visit [fully-server-side-rendered-web-apps.netlify.app/](https://fully-server-side-rendered-web-apps.netlify.app/) and press `f11` for full-screen mode.
 
 ## Edit
